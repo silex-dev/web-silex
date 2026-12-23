@@ -1,0 +1,1064 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sílex · Consultora de RRHH y gestión estratégica</title>
+<meta name="description" content="Consultora de RRHH y gestión estratégica que acompaña a empresas en procesos de transformación profunda. Liderazgo, cultura, empresas familiares y profesionalización.">
+<meta property="og:title" content="Sílex · Tu partner estratégico">
+<meta property="og:description" content="Consultora de RRHH y gestión estratégica. Acompañamos a empresas en procesos de transformación profunda.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.consultorasilex.com/">
+<meta property="og:image" content="https://www.consultorasilex.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#294762">
+<link rel="canonical" href="https://www.consultorasilex.com/">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+:root{
+  --navy:#294762; --navy-deep:#1f384f; --teal:#39696a; --teal-soft:#4f8584;
+  --bg:#ffffff; --surface:#eef2f5; --surface-2:#e2e9ef; --line:#cfd9e2;
+  --ink:#1d3347; --ink-soft:#4a6073; --on-dark:#ffffff; --on-dark-soft:#c9d6e1;
+  --accent:#39696a; --card:#ffffff;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1b26; --surface:#152634; --surface-2:#1b3041; --line:#2a4256;
+    --ink:#e6edf3; --ink-soft:#a9bccb; --accent:#6fa9a8; --card:#132230; --navy-deep:#0b1620;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1b26; --surface:#152634; --surface-2:#1b3041; --line:#2a4256;
+  --ink:#e6edf3; --ink-soft:#a9bccb; --accent:#6fa9a8; --card:#132230; --navy-deep:#0b1620;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal-soft);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4.2vw,44px);font-weight:700}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.pattern{position:relative;isolation:isolate}
+.pattern::before{content:"";position:absolute;inset:0;z-index:-1;background-image:url("data:image/webp;base64,UklGRoACAABXRUJQVlA4WAoAAAAQAAAA0AAAwAAAQUxQSN0BAAABCQaNpIjJZde/aeChVRDR/wlIJZ42fnKcBLigEGFHgUSYaBiTCB3PNgCFhSSA7Uoh/khfskFf6BVV6gr7l9kxdUMDJ/6JVgE2jA3FyWEsTtkWr1K4inI3AkK1bVaizwQzNHAT+JtgibANGBOsUWjA2IQGlwY02J8E3m+A86kLGDEBDNy2jSNZ7Y6fIHRgquQBF70ErBDZaUBk5wGsECEB/zx6W4kXJ4dOADH4GKCoCTZYBUXnMgrt4DhBXTtkthyg4tM+0SIZ+EcxR4dKhE8iHHhOX1LhaCvRMiJ4ASRgWK3XOiLER2Zrjs5LDIYoOo+K1188kemGTCpcx9qa1Q0WvFV1+LA1R4dv4UvkLDafVYEOBYNNYMCgTaEKBhlqdAJhweBIq1M2goRX6rSZ/rHRh7YSneb0j5kamyD30IHjhOj/ITYmYNpA9bCUrKXGDSz8KVn3IFTBuIFKRKgrOL/uYyHV58VuARZyd2F5twQNR8GkkRt8mgkHoiZ6ktNfROtYBdX9TgrJXwPGXhqFHJ1ZFoxMLQWPypdK26jgoYSi86JgtK6gf1ieAcNexSv8UuFDjA8K3iiWFB3mlhowpLPBhyU+swgNROqHgqlmBR0qFp0iMLC2wqcIGyxQLQAAVlA4IHwAAADQDACdASrRAMEAPjEYjESiIaEQFAAgAwS0t3C7WI2gBPYB77ZOQ99snIe+2TkPfbJyHvtk5D32ych77ZOQ99snIe+2TkPfbJyHvtk5D32ych77ZOQ99snIe+2TkPfbJyHvtk5D32ych77ZOQ99scAA/v/vAgAAAAAAAAAA");background-size:92px auto;background-repeat:repeat;background-position:18px 24px;opacity:.05;pointer-events:none}
+
+/* tab label, taken from the deck */
+.tab{display:inline-block;font-size:14px;font-weight:600;color:#fff;background:var(--navy);padding:5px 16px 5px 12px;border-radius:0 10px 0 0;margin-bottom:22px}
+.tab.light{background:rgba(255,255,255,.14)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.brand img{height:38px;width:auto}
+.brand .logo-dark{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .logo-light{display:none}:root:not([data-theme="light"]) .brand .logo-dark{display:block}}
+:root[data-theme="dark"] .brand .logo-light{display:none}:root[data-theme="dark"] .brand .logo-dark{display:block}
+nav.links{display:flex;gap:26px;font-size:15px;font-weight:500}
+nav.links a{text-decoration:none;color:var(--ink-soft);padding:10px 0}
+nav.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:#2e5859}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-small{min-height:44px;padding:8px 18px;font-size:15px}
+@media (max-width:900px){nav.links{display:none}}
+
+/* hero */
+.hero{background:var(--navy);color:var(--on-dark);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;align-items:end;gap:24px;min-height:min(640px,86vh);padding-top:56px}
+.hero-copy{align-self:center;padding-bottom:56px}
+.hero-logo{width:min(250px,60%);height:auto;margin-bottom:34px}
+.hero h1{font-size:clamp(40px,6.4vw,76px);font-weight:300;letter-spacing:-.02em;line-height:1.02}
+.hero h1 strong{display:block;font-weight:800}
+.hero .lede{margin-top:24px;font-size:clamp(17px,1.7vw,20px);color:var(--on-dark-soft);max-width:30em}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-photo{align-self:end;justify-self:center;width:100%;max-width:560px}
+.hero-photo img{width:100%;height:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.25))}
+@media (max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:40px;gap:8px}
+  .hero-copy{padding-bottom:12px}
+  .hero-photo{max-width:420px}
+}
+
+section{padding:clamp(64px,9vw,112px) 0}
+.intro{font-size:clamp(18px,1.9vw,21px);color:var(--ink-soft);max-width:36em;margin-top:18px}
+
+/* qué hacemos */
+.what{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:start}
+.spec{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.spec li{display:flex;gap:16px;align-items:baseline;padding:16px 4px;border-bottom:1px solid var(--line);font-size:18px;font-weight:500}
+.spec li::before{content:"";flex:none;width:10px;height:10px;background:var(--accent);transform:rotate(45deg) translateY(-2px)}
+.quote{margin-top:40px;padding:32px 32px 30px;background:var(--surface);border-radius:4px 28px 4px 28px;position:relative}
+.quote .qmark{font-size:88px;line-height:.6;font-weight:800;color:var(--accent);display:block;height:40px}
+.quote blockquote{margin:0;font-size:clamp(20px,2.2vw,25px);font-style:italic;font-weight:500;line-height:1.4}
+.quote p{margin-top:18px;font-size:14px;font-weight:700;color:var(--accent);letter-spacing:.02em}
+@media (max-width:820px){.what{grid-template-columns:1fr}}
+
+/* equipo */
+.team{background:var(--surface)}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
+.person{background:var(--card);border-radius:4px 32px 4px 4px;display:grid;grid-template-columns:200px 1fr;overflow:hidden}
+.person .ph{background:linear-gradient(180deg,var(--surface-2),var(--line));display:flex;align-items:flex-end;justify-content:center;padding-top:20px}
+.person .ph img{width:100%;height:auto;max-height:340px;object-fit:contain;object-position:bottom}
+.person .body{padding:28px 28px 30px}
+.person .role{font-size:14px;color:var(--accent);font-weight:600;margin-top:4px}
+.person .body p.bio{margin-top:16px;font-size:15.5px;color:var(--ink-soft)}
+.person .body p.bio + p.bio{margin-top:10px}
+.network{margin-top:28px;display:grid;grid-template-columns:1fr 1.25fr;background:var(--navy);color:#fff;border-radius:4px 4px 32px 4px;overflow:hidden}
+.network .txt{padding:36px}
+.network h3{font-size:clamp(22px,2.6vw,28px);font-weight:700}
+.network p{margin-top:12px;color:var(--on-dark-soft)}
+.network img{width:100%;height:100%;object-fit:cover;min-height:220px}
+@media (max-width:980px){.people{grid-template-columns:1fr}}
+@media (max-width:560px){.person{grid-template-columns:1fr}.person .ph{height:260px}.person .ph img{max-height:240px;width:auto}}
+@media (max-width:760px){.network{grid-template-columns:1fr}.network img{height:auto;min-height:0;aspect-ratio:880/295}}
+
+/* servicios */
+.svc-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.svc-head .intro{margin:0}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:48px}
+.svc{border:1px solid var(--line);border-radius:4px 28px 4px 4px;padding:30px 30px 26px}
+.svc h3{display:flex;align-items:center;gap:12px}
+.svc h3 svg{width:28px;height:28px;color:var(--accent);flex:none}
+.svc ul{list-style:none;margin:18px 0 0;padding:0}
+.svc li{padding:9px 0 9px 20px;position:relative;border-top:1px dashed var(--line);font-size:16px}
+.svc li:first-child{border-top:0}
+.svc li::before{content:"";position:absolute;left:0;top:18px;width:7px;height:7px;background:var(--accent);transform:rotate(45deg)}
+.svc li small{color:var(--ink-soft);font-size:14px}
+.svc.wide{grid-row:span 2}
+@media (max-width:820px){.svc-head,.svc-grid{grid-template-columns:1fr}.svc.wide{grid-row:auto}}
+
+/* metodología */
+.method{background:var(--navy-deep);color:#fff}
+.method .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.method .intro{color:var(--on-dark-soft)}
+.phases{list-style:none;margin:0;padding:0;counter-reset:f}
+.phase{display:grid;grid-template-columns:auto 1fr;gap:20px;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.phase:first-child{padding-top:0}
+.phase .n{font-size:15px;font-weight:800;color:#8fc4c2;white-space:nowrap;padding-top:3px}
+.phase .n b{display:block;font-size:44px;line-height:1;color:#fff;font-weight:800}
+.phase h3{font-size:18px}
+.phase p{margin-top:8px;font-style:italic;color:var(--on-dark-soft)}
+.method .grid>*,.what>*,.contact .grid>*,.hero .wrap>*{min-width:0}
+@media (max-width:820px){.method .grid{grid-template-columns:1fr}}
+.method figure{margin:32px 0 0;border-radius:4px 28px 4px 4px;overflow:hidden}
+.method figure img{width:100%;height:auto}
+
+/* por qué */
+.why-title{max-width:18em}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border-top:2px solid var(--navy)}
+:root[data-theme="dark"] .why{border-top-color:var(--accent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .why{border-top-color:var(--accent)}}
+.why div{padding:28px 28px 30px 0;border-bottom:1px solid var(--line)}
+.why div:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--line)}
+.why svg{width:34px;height:34px;color:var(--accent)}
+.why h3{margin-top:16px;font-size:18px}
+.why p{margin-top:8px;color:var(--ink-soft);font-size:15.5px}
+@media (max-width:900px){.why{grid-template-columns:1fr 1fr}.why div:not(:nth-child(3n+1)){padding-left:0;border-left:0}.why div:nth-child(2n){padding-left:24px;border-left:1px solid var(--line)}}
+@media (max-width:600px){.why{grid-template-columns:1fr}.why div,.why div:nth-child(2n){padding-left:0!important;border-left:0!important}}
+
+/* mvv */
+.mvv{background:var(--surface)}
+.mvv-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.mv{background:var(--card);padding:32px;border-radius:4px 28px 4px 4px}
+.mv h3{font-size:22px;color:var(--accent)}
+.mv p.lead{margin-top:12px;font-size:19px;font-weight:600;line-height:1.45}
+.mv p.more{margin-top:12px;color:var(--ink-soft)}
+.values{grid-column:1 / -1;background:var(--card);padding:32px;border-radius:4px 4px 28px 4px}
+.values h3{font-size:22px;color:var(--accent)}
+.values dl{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 32px;margin:20px 0 0}
+.values dt{font-weight:700}
+.values dd{margin:4px 0 0;color:var(--ink-soft);font-style:italic}
+@media (max-width:820px){.mvv-grid{grid-template-columns:1fr}.values dl{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.values dl{grid-template-columns:1fr}}
+
+/* contacto */
+.contact{background:var(--navy);color:#fff}
+.contact .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.contact h2{font-size:clamp(32px,5vw,54px);font-weight:300}
+.contact h2 strong{font-weight:800;display:block}
+.contact .intro{color:var(--on-dark-soft)}
+.clist{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.clist a{display:flex;align-items:center;gap:16px;padding:16px 20px;border-radius:14px;background:rgba(255,255,255,.08);text-decoration:none;min-height:64px;transition:background .2s}
+.clist a:hover{background:rgba(255,255,255,.16)}
+.clist svg{width:24px;height:24px;flex:none;color:#9fd1cf}
+.clist span{display:block}
+.clist .k{font-size:13px;color:var(--on-dark-soft);font-weight:500}
+.clist .v{font-weight:600;font-size:17px;word-break:break-word}
+@media (max-width:820px){.contact .grid{grid-template-columns:1fr}}
+
+footer{background:var(--navy-deep);color:var(--on-dark-soft);font-size:14px;padding:28px 0 calc(28px + 64px)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer img{height:30px;width:auto}
+@media (min-width:821px){footer{padding-bottom:28px}}
+
+.foot-r{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.foot-r a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:#fff}
+.foot-r a:hover{background:rgba(255,255,255,.1)}
+.foot-r svg{width:22px;height:22px}
+.foot-r span{margin-left:8px}
+
+/* búsquedas */
+.jobs{background:var(--surface)}
+.jobs-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px;margin-top:44px}
+.job{position:relative;background:var(--card);border-radius:4px 28px 4px 4px;padding:28px 28px 26px;display:flex;flex-direction:column;gap:12px}
+.job.closed{opacity:.6}
+.job .co{font-size:14px;font-weight:600;color:var(--accent)}
+.is-editor .job>:first-child{padding-right:150px}
+.job h3{font-size:21px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;font-weight:600;background:var(--surface);color:var(--ink-soft);padding:5px 12px;border-radius:999px}
+.chip.st{background:#f3e3c3;color:#6b4a0e}
+.job p.d{color:var(--ink-soft);font-size:15.5px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line}
+.job .ja{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:auto;padding-top:8px}
+.job .readmore{margin-top:0}
+.jobs-empty{margin-top:44px;padding:36px 28px;border:1px dashed var(--line);border-radius:4px 28px 4px 4px;color:var(--ink-soft);text-align:center}
+.jobs-empty p{margin:0 auto 16px;max-width:32em}
+.jobs-empty p:last-child{margin-bottom:0}
+.cv-box{margin-top:28px;background:var(--navy);color:#fff;border-radius:4px 4px 28px 4px;padding:30px 32px;display:flex;align-items:center;justify-content:space-between;gap:20px 32px;flex-wrap:wrap}
+.cv-box h3{font-size:21px}
+.cv-box p{margin-top:6px;color:var(--on-dark-soft)}
+.field.check label{display:flex;align-items:center;gap:12px;margin:0;cursor:pointer;min-height:44px}
+.field.check input{width:22px;height:22px;accent-color:var(--teal)}
+#view-body .job-detail .co{font-weight:600;color:var(--accent)}
+#view-body .job-detail .chips{margin:0 0 20px}
+#view-body .job-detail .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+@media (max-width:1000px){nav.links{display:none}}
+/* floating whatsapp for phones */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;display:none;align-items:center;gap:10px;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;padding:14px 20px;border-radius:999px;box-shadow:0 10px 24px rgba(15,30,45,.3)}
+.fab svg{width:22px;height:22px}
+@media (max-width:820px){.fab{display:inline-flex}}
+
+/* one entrance moment: hero */
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero-copy>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero-copy>*:nth-child(2){animation-delay:.08s}.hero-copy>*:nth-child(3){animation-delay:.16s}.hero-copy>*:nth-child(4){animation-delay:.24s}
+.hero-photo{animation:rise 1s .2s cubic-bezier(.2,.7,.2,1) both}
+
+/* nuestro trabajo */
+[hidden]{display:none!important}
+.work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;background:var(--surface);padding:5px;border-radius:999px}
+.tabs button{font:inherit;font-size:15px;font-weight:600;border:0;background:transparent;color:var(--ink-soft);padding:10px 18px;min-height:44px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff}
+:root[data-theme="dark"] .tabs button[aria-selected="true"]{background:var(--teal)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tabs button[aria-selected="true"]{background:var(--teal)}}
+.tabs .count{font-weight:500;opacity:.7;margin-left:4px}
+.work-panel{margin-top:40px}
+.add-row{display:flex;justify-content:flex-start;margin-bottom:24px}
+.btn-line{border-color:var(--line);color:var(--ink);background:transparent}
+.btn-line:hover{border-color:var(--ink-soft)}
+.btn-add{border:2px dashed var(--accent);color:var(--accent);background:transparent}
+.btn-add:hover{background:var(--surface)}
+.btn-add svg{width:18px;height:18px}
+.empty{padding:48px 24px;text-align:center;border:1px dashed var(--line);border-radius:4px 28px 4px 4px;color:var(--ink-soft)}
+.empty p{max-width:30em;margin:0 auto 18px}
+
+.gallery{columns:3 260px;column-gap:16px}
+.gallery figure{break-inside:avoid;margin:0 0 16px;position:relative}
+.gallery button.ph{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:4px 20px 4px 4px;overflow:hidden}
+.gallery img{width:100%;height:auto}
+.gallery figcaption{font-size:14px;color:var(--ink-soft);margin-top:8px}
+
+.clients{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}
+.client{position:relative;background:var(--surface);border-radius:4px 20px 4px 4px;min-height:130px;display:flex;align-items:center;justify-content:center;padding:22px;text-align:center}
+.client img{max-height:70px;max-width:100%;width:auto;object-fit:contain}
+.client .nm{font-weight:700;font-size:17px}
+.client a{text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:10px}
+.client .sub{font-size:13px;color:var(--ink-soft);font-weight:500}
+:root[data-theme="dark"] .client{background:#e9eef2;color:#1d3347}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .client{background:#e9eef2;color:#1d3347}}
+
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.project{position:relative;border:1px solid var(--line);border-radius:4px 28px 4px 4px;overflow:hidden;display:flex;flex-direction:column}
+.project img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.project .pb{padding:24px 24px 26px}
+.project .who{font-size:14px;font-weight:600;color:var(--accent)}
+.project h3{margin-top:6px}
+.project p.d{margin-top:10px;color:var(--ink-soft);font-size:15.5px;white-space:pre-line}
+
+.articles{display:grid;gap:0;border-top:1px solid var(--line)}
+.article{position:relative;display:grid;grid-template-columns:200px 1fr;gap:28px;padding:28px 0;border-bottom:1px solid var(--line);align-items:start}
+.article.noimg{grid-template-columns:1fr}
+.article img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px 20px 4px 4px}
+.article time{font-size:14px;color:var(--ink-soft);font-weight:500}
+.article h3{font-size:clamp(20px,2.2vw,24px);margin-top:4px}
+.article p.s{margin-top:10px;color:var(--ink-soft);max-width:44em}
+.readmore{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;color:var(--accent);background:none;border:0;padding:8px 0;font:inherit;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+@media (max-width:620px){.article{grid-template-columns:1fr;gap:16px}}
+
+.item-tools{display:none;gap:6px;position:absolute;top:10px;right:10px;z-index:2}
+.is-editor .item-tools{display:flex}
+.article .item-tools{top:28px;right:0}
+.item-tools button{font:inherit;font-size:13px;font-weight:600;border:0;border-radius:999px;padding:8px 12px;min-height:36px;background:rgba(20,35,50,.85);color:#fff;cursor:pointer}
+.item-tools button.danger{background:#9b2c2c}
+.item-tools button:hover{filter:brightness(1.15)}
+
+/* dialogs */
+.dlg{border:0;padding:0;border-radius:4px 28px 4px 4px;background:var(--bg);color:var(--ink);width:min(560px,calc(100% - 24px));max-height:calc(100% - 32px);box-shadow:0 30px 60px rgba(10,20,30,.35)}
+.dlg-wide{width:min(900px,calc(100% - 24px))}
+.dlg::backdrop{background:rgba(15,27,38,.7)}
+.dlg form,.dlg>div{padding:0}
+.dlg-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 18px 6px 26px;position:sticky;top:0;background:var(--bg);z-index:1}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:0;background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.icon-btn svg{width:20px;height:20px}
+.fields{padding:10px 26px 0;display:grid;gap:18px}
+.field label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.field .hint{font-weight:400;color:var(--ink-soft);font-size:13px}
+.field input[type=text],.field input[type=url],.field input[type=date],.field textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px}
+.field textarea{min-height:110px;resize:vertical;line-height:1.5}
+.field input[type=file]{font:inherit;font-size:15px;width:100%}
+.field .preview{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.field .preview img{height:72px;width:auto;border-radius:6px;background:var(--surface)}
+.field .preview button{font:inherit;font-size:13px;border:0;background:none;color:var(--accent);text-decoration:underline;cursor:pointer;min-height:36px}
+.form-error{color:#b42318;font-size:14px;font-weight:600;padding:8px 26px 0;min-height:1em;margin:0}
+:root[data-theme="dark"] .form-error{color:#ff9b8f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .form-error{color:#ff9b8f}}
+.dlg-actions{display:flex;justify-content:flex-end;gap:10px;padding:18px 26px 24px}
+#view-body{padding:0 26px 28px}
+#view-body img.big{width:100%;height:auto;border-radius:4px 20px 4px 4px}
+#view-body .cap{margin-top:12px;color:var(--ink-soft)}
+#view-body time{font-size:14px;color:var(--ink-soft);font-weight:500}
+#view-body h2{font-size:clamp(26px,3.4vw,36px);margin:6px 0 18px}
+#view-body .body p{margin:0 0 16px;max-width:40em}
+#view-body .body img{margin:0 0 22px}
+
+/* barra de publicación */
+.pubbar{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:0 12px calc(12px + env(safe-area-inset-bottom,0px))}
+.pubbar-in{max-width:760px;margin:0 auto;background:var(--navy-deep);color:#fff;border-radius:18px;padding:12px 12px 12px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;box-shadow:0 16px 40px rgba(10,20,30,.4)}
+.pubbar #pub-msg{font-weight:600;font-size:15px}
+.pub-actions{display:flex;gap:8px}
+.btn-line-light{border-color:rgba(255,255,255,.4);color:#fff;background:transparent}
+.is-editor .fab{display:none!important}
+.btn[disabled]{opacity:.6;cursor:progress}
+</style>
+</head>
+<body>
+<div id="root">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.6-2-1-1 .9a5 5 0 0 1-2.9-2.9l.9-1-1-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 7 8.5-7"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.3 6.7v.1"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.8v.1M11.5 16v-5.5M11.5 13c0-1.6 1-2.6 2.4-2.6s2.1.9 2.1 2.6V16"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Sílex, inicio">
+      <img class="logo-light" src="img/logo_color_nt.webp" alt="Sílex">
+      <img class="logo-dark" src="img/logo_white_nt.webp" alt="Sílex">
+    </a>
+    <nav class="links" aria-label="Secciones">
+      <a href="#que-hacemos">Qué hacemos</a>
+      <a href="#equipo">Quiénes somos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#metodologia">Metodología</a>
+      <a href="#trabajo" data-nav-trabajo hidden>Nuestro trabajo</a>
+      <a href="#busquedas">Búsquedas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-primary btn-small" href="#contacto">Contactanos</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero pattern" style="padding:0">
+    <div class="wrap">
+      <div class="hero-copy">
+        <img class="hero-logo" src="img/logo_white.webp" alt="Sílex, tu partner estratégico">
+        <h1>Transformación que se enciende <strong>desde adentro</strong></h1>
+        <p class="lede">Somos una consultora de RRHH y gestión estratégica. Acompañamos a empresas en procesos de transformación profunda, con un enfoque vivencial y personalizado.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/5493496443367?text=Hola%20S%C3%ADlex%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Escribinos por WhatsApp</a>
+          <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="img/duo.webp" alt="Cristian Toani y Joaquín Perrig, fundadores de Sílex" width="1100" height="909">
+      </div>
+    </div>
+  </section>
+
+  <section id="que-hacemos">
+    <div class="wrap what">
+      <div>
+        <span class="tab">Qué es Sílex y qué hacemos</span>
+        <h2>Acompañamos a las empresas a convertirse en su mejor versión</h2>
+        <p class="intro">Alineamos cultura, liderazgo y estrategia para que los cambios sean reales, humanos y sostenibles.</p>
+        <div class="quote">
+          <span class="qmark" aria-hidden="true">“</span>
+          <blockquote>Buscamos que cada intervención sea una experiencia que encienda el cambio desde adentro.</blockquote>
+          <p>Nuestro enfoque es vivencial y personalizado</p>
+        </div>
+      </div>
+      <div>
+        <h3 style="margin:6px 0 18px;color:var(--ink-soft);font-weight:600;font-size:16px">Nos especializamos en</h3>
+        <ul class="spec">
+          <li>Alinear la identidad organizacional</li>
+          <li>Fortalecer el liderazgo</li>
+          <li>Diseñar y activar la cultura organizacional</li>
+          <li>Mejorar la gestión</li>
+          <li>Profesionalizar la organización</li>
+          <li>Gestionar empresas familiares y su gobernanza</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipo" class="team">
+    <div class="wrap">
+      <span class="tab">Quiénes somos</span>
+      <h2>Dos profesionales, un mismo propósito</h2>
+      <div class="people">
+        <article class="person">
+          <div class="ph"><img src="img/cristian.webp" alt="Cristian Toani" loading="lazy"></div>
+          <div class="body">
+            <h3>Cristian Toani</h3>
+            <p class="role">Licenciado en RRHH · Coach ontológico, laboral y de equipos</p>
+            <p class="bio">Más de 10 años de experiencia en liderazgo y desarrollo de equipos, con vocación por potenciar el crecimiento de las personas.</p>
+            <p class="bio">Se desempeña como responsable de área y consultor, integrando la gestión operativa con una visión estratégica del desarrollo organizacional. Su propósito: conectar, comprender y construir junto a las personas caminos que las acerquen a sus metas.</p>
+          </div>
+        </article>
+        <article class="person">
+          <div class="ph"><img src="img/joaquin.webp" alt="Joaquín Perrig" loading="lazy"></div>
+          <div class="body">
+            <h3>Joaquín Perrig</h3>
+            <p class="role">Ingeniero industrial</p>
+            <p class="bio">Brinda asistencia técnica a pymes, empresas familiares y emprendedores para fortalecer su gestión, lograr sostenibilidad y competitividad.</p>
+            <p class="bio">Acompaña especialmente a empresas familiares para mantener la unidad, vínculos sólidos y un negocio que crezca y se proyecte, combinando visión estratégica con acciones concretas que ordenan, profesionalizan y potencian la empresa.</p>
+          </div>
+        </article>
+      </div>
+      <div class="network">
+        <div class="txt">
+          <h3>No caminamos solos</h3>
+          <p>Contamos con una red de profesionales que colaboran con nosotros para dar respuestas integrales a cada necesidad.</p>
+        </div>
+        <img src="img/grupo.webp" alt="Jornada de trabajo de Sílex con un grupo de participantes" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="wrap">
+      <div class="svc-head">
+        <div>
+          <span class="tab">Servicios</span>
+          <h2>Pasar de una gestión intuitiva a una gestión planificada</h2>
+        </div>
+        <p class="intro">Profesionalizar para que la empresa sea menos dependiente y capaz de crecer de forma sostenible.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc wide">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Consultoría integral</h3>
+          <ul>
+            <li>Planificación y estructura organizacional</li>
+            <li>Gestión y gobernanza de la empresa familiar</li>
+            <li>Desarrollo de modelo de negocio</li>
+            <li>Gestión y fortalecimiento del capital humano</li>
+            <li>Coaching ejecutivo y organizacional</li>
+            <li>Clima y bienestar organizacional</li>
+            <li>Análisis y estandarización de procesos</li>
+            <li>Proceso de búsqueda</li>
+          </ul>
+        </div>
+        <div class="svc">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5M15 14.3c2.8-.4 5.2 1 5.8 4.2"/></svg>Capacitaciones y entrenamiento</h3>
+          <ul>
+            <li>Team building transformador</li>
+            <li>Bootcamp de liderazgo consciente <small>(mandos medios y ejecutivos)</small></li>
+            <li>Jornada de clima laboral y bienestar</li>
+            <li>Workshop: propósito y estrategia organizacional</li>
+            <li>Dinámicas lúdicas</li>
+          </ul>
+        </div>
+        <div class="svc">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8 11.5c.6-1.6 1.6-2.5 3-2.5"/></svg>Búsqueda de personal</h3>
+          <ul>
+            <li>Reclutamiento y selección de personal</li>
+            <li>Headhunting <small>(gerentes, mandos medios y profesionales)</small></li>
+            <li>Gestión de evaluación psicotécnica</li>
+          </ul>
+        </div>
+        <div class="svc" style="grid-column:1 / -1">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20L12 5l9 15zM9 20l3-5 3 5"/></svg>Experiencias familiares</h3>
+          <ul style="display:flex;flex-wrap:wrap;gap:0 40px">
+            <li style="border-top:0">Campamentos</li>
+            <li style="border-top:0">Jornadas y encuentros de alto impacto</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="metodologia" class="method pattern">
+    <div class="wrap grid">
+      <div>
+        <span class="tab light">Metodología</span>
+        <h2>Cuatro fases para que el cambio se sostenga</h2>
+        <p class="intro">Cada proceso se diseña a medida, con las personas que lo van a vivir.</p>
+        <figure><img src="img/escenario.webp" alt="Cristian Toani dando una charla frente a un auditorio" loading="lazy"></figure>
+      </div>
+      <ol class="phases">
+        <li class="phase"><span class="n">Fase<b>1</b></span><div><h3>Diagnóstico profundo y alineación de expectativas</h3><p>“No se transforma lo que no se comprende.”</p></div></li>
+        <li class="phase"><span class="n">Fase<b>2</b></span><div><h3>Diseño colaborativo del proceso de transformación</h3><p>“El compromiso nace cuando las personas co-crean el camino.”</p></div></li>
+        <li class="phase"><span class="n">Fase<b>3</b></span><div><h3>Intervención vivencial y estratégica</h3><p>“La transformación se consolida cuando se vive y se practica.”</p></div></li>
+        <li class="phase"><span class="n">Fase<b>4</b></span><div><h3>Evaluación, cierre y retroalimentación</h3><p>“Medir, reflexionar y celebrar permite consolidar el aprendizaje.”</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+
+  <section id="trabajo" class="work" hidden>
+    <div class="wrap">
+      <div class="work-head">
+        <div>
+          <span class="tab">Nuestro trabajo</span>
+          <h2>Experiencias, clientes y novedades</h2>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Contenido"></div>
+      </div>
+      <div class="work-panel" role="tabpanel"></div>
+    </div>
+  </section>
+
+  <section id="por-que">
+    <div class="wrap">
+      <span class="tab">Por qué elegirnos</span>
+      <h2 class="why-title">No es solo diagnóstico. Es transformación real.</h2>
+      <div class="why">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><h3>Diagnóstico inmersivo y vivencial</h3><p>Entramos al sistema, escuchamos y leemos lo que no se dice.</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/></svg><h3>Intervenciones según el dolor real</h3><p>Adaptamos metodologías potentes a la raíz de cada problema.</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12l3 3 5-6"/><path d="M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0"/></svg><h3>Co-creación con los actores clave</h3><p>Los cambios sostenibles se construyen con las personas, no para ellas.</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4"/></svg><h3>Ajuste continuo y feedback activo</h3><p>Acompañamos todo el proceso con una lógica ágil: escuchamos, iteramos y corregimos en tiempo real.</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><h3>Facilitación emocional y estratégica</h3><p>Generamos momentos de alto impacto donde se abren decisiones profundas.</p></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><h3>Resultados visibles y sostenibles</h3><p>Cultura fortalecida y un cambio que se ve, se siente y se sostiene en el tiempo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mvv">
+    <div class="wrap">
+      <span class="tab">Misión, visión y valores</span>
+      <h2>Lo que nos mueve</h2>
+      <div class="mvv-grid">
+        <div class="mv"><h3>Visión</h3><p class="lead">Ser el socio estratégico en quien las empresas confían cuando buscan claridad, propósito y evolución.</p><p class="more">Queremos dejar huella en cada organización, generando un antes y un después en su forma de liderar, motivar y crecer.</p></div>
+        <div class="mv"><h3>Misión</h3><p class="lead">Inspirar a las organizaciones a convertirse en su mejor versión, alineando cultura, liderazgo y estrategia para alcanzar lo que hoy creen imposible.</p><p class="more">Activamos su transformación desde adentro, generando cambios reales, humanos y sostenibles.</p></div>
+        <div class="values"><h3>Valores</h3>
+          <dl>
+            <div><dt>Humanidad</dt><dd>Cada transformación empieza por las personas.</dd></div>
+            <div><dt>Impacto real</dt><dd>Buscamos dejar huella.</dd></div>
+            <div><dt>Propósito</dt><dd>Actuamos desde lo que nos inspira.</dd></div>
+            <div><dt>Claridad</dt><dd>Foco y orden en medio del ruido.</dd></div>
+            <div><dt>Confianza</dt><dd>Tu aliado, tu respaldo, tu crecimiento.</dd></div>
+            <div><dt>Coherencia</dt><dd>Lo que decimos, lo vivimos.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="busquedas" class="jobs">
+    <div class="wrap">
+      <div class="svc-head">
+        <div>
+          <span class="tab">Búsquedas laborales</span>
+          <h2>Sumate a los equipos que acompañamos</h2>
+        </div>
+        <p class="intro">Acá publicamos las búsquedas activas. Si alguna te interesa, postulate y cargá tu CV en nuestro formulario.</p>
+      </div>
+      <div id="jobs-list" class="jobs-list"></div>
+      <div class="cv-box">
+        <div>
+          <h3>¿No encontrás una búsqueda para vos?</h3>
+          <p>Dejanos tu CV igual y lo tenemos en cuenta para próximas oportunidades.</p>
+        </div>
+        <a class="btn btn-primary" id="cv-spont" href="mailto:silex@consultorasilex.com">Dejar mi CV</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact pattern">
+    <div class="wrap grid">
+      <div>
+        <span class="tab light">Contacto</span>
+        <h2>Hablemos de tu <strong>organización</strong></h2>
+        <p class="intro">Contanos qué está pasando en tu empresa y armamos juntos el camino.</p>
+      </div>
+      <ul class="clist">
+        <li><a href="https://wa.me/5493496443367?text=Hola%20S%C3%ADlex%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span><span class="k">WhatsApp</span><span class="v">3496 443367</span></span></a></li>
+        <li><a href="https://wa.me/5493492323489?text=Hola%20S%C3%ADlex%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span><span class="k">WhatsApp</span><span class="v">3492 323489</span></span></a></li>
+        <li><a href="mailto:silex@consultorasilex.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><span class="k">Email</span><span class="v">silex@consultorasilex.com</span></span></a></li>
+        <li><a href="https://www.instagram.com/silextupartner/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg><span><span class="k">Instagram</span><span class="v">@silextupartner</span></span></a></li>
+        <li><a href="https://www.linkedin.com/company/108626218/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-in"/></svg><span><span class="k">LinkedIn</span><span class="v">Sílex Consultora</span></span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo_white_nt.webp" alt="Sílex">
+    <span class="foot-r"><a href="https://www.instagram.com/silextupartner/" target="_blank" rel="noopener" aria-label="Instagram de Sílex"><svg aria-hidden="true"><use href="#i-ig"/></svg></a><a href="https://www.linkedin.com/company/108626218/" target="_blank" rel="noopener" aria-label="LinkedIn de Sílex"><svg aria-hidden="true"><use href="#i-in"/></svg></a><span>Sílex · Consultora de RRHH y gestión estratégica</span></span>
+  </div>
+</footer>
+
+
+
+<dialog id="dlg-view" class="dlg dlg-wide">
+  <div class="dlg-head"><span></span><button type="button" class="icon-btn" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="view-body"></div>
+</dialog>
+
+
+<a class="fab" href="https://wa.me/5493496443367?text=Hola%20S%C3%ADlex%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+</div>
+<script type="application/json" id="content">{"fotos": [], "clientes": [{"id": "mumnmtzu48eiz", "name": "Fiesta Manía", "sector": "", "url": "", "img": "img/clientes/fiesta-mania.webp"}, {"id": "mue8wj7deoaml", "name": "DelTambo", "sector": "", "url": "", "img": "img/clientes/deltambo.webp"}, {"id": "mue8vzpux1xy0", "name": "DEISA", "sector": "", "url": "", "img": "img/clientes/deisa.webp"}, {"id": "mue8rkpvf5di5", "name": "IMPLECOR", "sector": "", "url": "", "img": "img/clientes/implecor.webp"}, {"id": "mue8qzbu5ey3a", "name": "DANIVAN", "sector": "", "url": "", "img": "img/clientes/danivan.webp"}, {"id": "mue8joiam6hbf", "name": "Rizzo Refrigeraciones", "sector": "", "url": "", "img": "img/clientes/rizzo-refrigeraciones.webp"}], "proyectos": [], "articulos": [], "busquedas": [{"id": "mwj6l947s78ub", "title": "Analista de Atención al afiliado", "company": "Confidencial", "place": "Rafaela", "mode": "Presencial", "desc": "¿Te gusta ayudar a las personas, resolver consultas y brindar una buena experiencia de atención? ¡Esta oportunidad puede ser para vos!\n\nDesde Sílex buscamos un/a ANALISTA DE ATENCIÓN AL AFILIADO para incorporarse a una organización del sector salud en crecimiento.\n\n📍 Rafaela, Santa Fe\n🕘 Lunes a viernes | 8 a 13:30 h\n🏢 Modalidad presencial | Jornada reducida\n\n¿Qué buscamos?\n✔️ Formación en Administración o carreras afines.\n✔️ Entre 2 y 5 años de experiencia en atención al cliente, afiliados o pacientes.\n✔️ Manejo de Microsoft Office.\n✔️ Muy buenas habilidades de comunicación, empatía y organización.\n✔️ Proactividad y orientación a la resolución.\n\n¿Cuál será tu desafío?\n\nBrindar atención a los afiliados, gestionar consultas y solicitudes, realizar el seguimiento de cada caso y asegurar que cada persona reciba una respuesta clara y oportuna.\n\n📩 ¿Te interesa?", "apply": "", "open": true}]}</script>
+<script>(function () {
+  "use strict";
+  var MAX_BYTES = 15.5 * 1024 * 1024;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+
+  var saved = JSON.parse($("#content").textContent);
+  var content = clone(saved);
+  ["fotos", "clientes", "proyectos", "articulos", "busquedas"].forEach(function (k) { if (!Array.isArray(content[k])) content[k] = []; });
+
+  // Página estática
+  var root = $("#root");
+
+  var editor = false, art = null, dirty = false, busy = false;
+  var active = null;
+
+  var TYPES = {
+    fotos: { tab: "Fotos", one: "foto", add: "Agregar fotos", empty: "Subí fotos de jornadas, capacitaciones o encuentros.",
+      fields: [
+        { k: "img", label: "Foto", type: "image", req: true, multiple: true, max: 1600 },
+        { k: "caption", label: "Epígrafe", hint: "(opcional)", type: "text" }
+      ] },
+    clientes: { tab: "Clientes", one: "cliente", add: "Agregar cliente", empty: "Sumá las empresas que confían en ustedes, con su logo si lo tenés.",
+      fields: [
+        { k: "name", label: "Nombre de la empresa", type: "text", req: true },
+        { k: "img", label: "Logo", hint: "(opcional, mejor con fondo transparente)", type: "image", max: 500, logo: true },
+        { k: "sector", label: "Rubro o ciudad", hint: "(opcional)", type: "text" },
+        { k: "url", label: "Sitio web", hint: "(opcional)", type: "url" }
+      ] },
+    proyectos: { tab: "Proyectos", one: "proyecto", add: "Agregar proyecto", empty: "Contá procesos que acompañaron: qué se trabajó y qué cambió.",
+      fields: [
+        { k: "title", label: "Título", type: "text", req: true },
+        { k: "who", label: "Cliente o tipo de empresa", hint: "(opcional)", type: "text" },
+        { k: "desc", label: "Descripción", type: "textarea" },
+        { k: "img", label: "Foto", hint: "(opcional)", type: "image", max: 1400 }
+      ] },
+    articulos: { tab: "Artículos", one: "artículo", add: "Agregar artículo", empty: "Publicá notas y reflexiones, o enlazá artículos que escribieron en otros medios.",
+      fields: [
+        { k: "title", label: "Título", type: "text", req: true },
+        { k: "date", label: "Fecha", type: "date" },
+        { k: "summary", label: "Resumen", hint: "(se muestra en la lista)", type: "textarea", rows: 3 },
+        { k: "body", label: "Texto completo", hint: "(opcional, si lo querés publicar acá)", type: "textarea", rows: 10 },
+        { k: "link", label: "Link externo", hint: "(opcional, si está publicado en otro sitio)", type: "url" },
+        { k: "img", label: "Imagen", hint: "(opcional)", type: "image", max: 1400 }
+      ] }
+  };
+  var ORDER = ["fotos", "clientes", "proyectos", "articulos"];
+  TYPES.busquedas = { tab: "Búsquedas", one: "búsqueda", add: "Publicar búsqueda", empty: "",
+    fields: [
+      { k: "title", label: "Puesto", type: "text", req: true },
+      { k: "company", label: "Empresa o rubro", hint: "(opcional, podés poner \u201cConfidencial\u201d)", type: "text" },
+      { k: "place", label: "Ubicación", hint: "(opcional)", type: "text" },
+      { k: "mode", label: "Modalidad", hint: "(opcional: presencial, híbrida, remota, jornada)", type: "text" },
+      { k: "desc", label: "Descripción", hint: "(tareas, requisitos, qué ofrecen)", type: "textarea", rows: 8 },
+      { k: "apply", label: "Link de postulación", hint: "(opcional: si lo dejás vacío, se usa el formulario de Sílex con esta búsqueda ya completada)", type: "url" },
+      { k: "open", label: "Búsqueda abierta (visible en la página)", type: "checkbox", def: true }
+    ] };
+  var MAIL = "silex@consultorasilex.com";
+  var FORM = "https://docs.google.com/forms/d/1OI4pkYOOfGC49N1XS0i8kGJ9E2wRrcvMf6R6BJhrXz8/viewform?usp=pp_url&entry.1164692583=";
+  function formLink(puesto) { return FORM + encodeURIComponent(puesto); }
+  function mailto(subject, body) { return "mailto:" + MAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body); }
+  function applyMail(j) {
+    return mailto("Postulación: " + j.title, "Hola, equipo de Sílex:\n\nMe quiero postular a la búsqueda \u201c" + j.title + "\u201d" + (j.company ? " (" + j.company + ")" : "") + ". Adjunto mi CV.\n\nNombre y apellido:\nTeléfono:\nLocalidad:\n\nGracias.");
+  }
+
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+  function el(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (k === "text") e.textContent = attrs[k];
+      else if (k === "class") e.className = attrs[k];
+      else if (k.slice(0, 2) === "on") e.addEventListener(k.slice(2), attrs[k]);
+      else e.setAttribute(k, attrs[k]);
+    });
+    (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return e;
+  }
+  function safeUrl(u) {
+    if (!u) return "";
+    u = String(u).trim();
+    if (!/^https?:\/\//i.test(u)) u = "https://" + u;
+    try { var p = new URL(u); return (p.protocol === "http:" || p.protocol === "https:") ? p.href : ""; } catch (e) { return ""; }
+  }
+  function host(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } }
+  function fmtDate(d) {
+    if (!d) return "";
+    var p = d.split("-"); if (p.length !== 3) return d;
+    var m = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+    return parseInt(p[2], 10) + " de " + m[parseInt(p[1], 10) - 1] + " de " + p[0];
+  }
+  function icon(path) {
+    var s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("fill", "none"); s.setAttribute("stroke", "currentColor");
+    s.setAttribute("stroke-width", "2"); s.setAttribute("stroke-linecap", "round"); s.setAttribute("aria-hidden", "true");
+    var p = document.createElementNS("http://www.w3.org/2000/svg", "path"); p.setAttribute("d", path); s.appendChild(p);
+    return s;
+  }
+
+  // ---------- render ----------
+  var section = $("#trabajo"), tabsEl = $(".tabs", section), panel = $(".work-panel", section), navLink = $("[data-nav-trabajo]");
+
+  function visibleTypes() { return ORDER.filter(function (t) { return editor || content[t].length; }); }
+
+  function render() { renderWork(); renderJobs(); }
+
+  function renderWork() {
+    var types = visibleTypes();
+    section.hidden = !types.length;
+    if (navLink) navLink.hidden = !types.length;
+    if (!types.length) return;
+    if (types.indexOf(active) < 0) active = types[0];
+
+    tabsEl.textContent = "";
+    types.forEach(function (t) {
+      var b = el("button", { type: "button", role: "tab", id: "tab-" + t, "aria-selected": String(t === active), "aria-controls": "work-panel",
+        onclick: function () { active = t; render(); } }, [TYPES[t].tab]);
+      if (editor) b.appendChild(el("span", { class: "count", text: "(" + content[t].length + ")" }));
+      tabsEl.appendChild(b);
+    });
+    panel.id = "work-panel"; panel.setAttribute("aria-labelledby", "tab-" + active);
+    panel.textContent = "";
+
+    var list = content[active], T = TYPES[active];
+    if (editor && list.length) {
+      panel.appendChild(el("div", { class: "add-row" }, [addButton(active)]));
+    }
+    if (!list.length) {
+      panel.appendChild(el("div", { class: "empty" }, [el("p", { text: "Todavía no hay " + T.tab.toLowerCase() + ". " + T.empty }), addButton(active)]));
+      return;
+    }
+    panel.appendChild(RENDER[active](list));
+  }
+
+  function addButton(t) {
+    var b = el("button", { type: "button", class: "btn btn-add", onclick: function () { openEditor(t, null); } }, [icon("M12 5v14M5 12h14"), TYPES[t].add]);
+    return b;
+  }
+
+  function tools(t, item) {
+    if (!editor) return null;
+    var del = el("button", { type: "button", class: "danger", text: "Eliminar" });
+    var timer = null;
+    del.addEventListener("click", function () {
+      if (del.dataset.armed) {
+        content[t] = content[t].filter(function (x) { return x.id !== item.id; });
+        markDirty(); render(); return;
+      }
+      del.dataset.armed = "1"; del.textContent = "¿Eliminar?";
+      timer = setTimeout(function () { delete del.dataset.armed; del.textContent = "Eliminar"; }, 3000);
+    });
+    return el("div", { class: "item-tools" }, [
+      el("button", { type: "button", text: "Editar", onclick: function () { openEditor(t, item); } }),
+      del
+    ]);
+  }
+
+  var RENDER = {
+    fotos: function (list) {
+      var g = el("div", { class: "gallery" });
+      list.forEach(function (f) {
+        var fig = el("figure", null, [
+          el("button", { type: "button", class: "ph", "aria-label": f.caption ? "Ampliar: " + f.caption : "Ampliar foto", onclick: function () { viewPhoto(f); } },
+            [el("img", { src: f.img, alt: f.caption || "Foto de Sílex", loading: "lazy" })]),
+          f.caption ? el("figcaption", { text: f.caption }) : null,
+          tools("fotos", f)
+        ]);
+        g.appendChild(fig);
+      });
+      return g;
+    },
+    clientes: function (list) {
+      var g = el("div", { class: "clients" });
+      list.forEach(function (c) {
+        var inner = [
+          c.img ? el("img", { src: c.img, alt: c.name, loading: "lazy" }) : el("span", { class: "nm", text: c.name }),
+          c.sector ? el("span", { class: "sub", text: c.sector }) : null
+        ];
+        var u = safeUrl(c.url);
+        var box = u ? el("a", { href: u, target: "_blank", rel: "noopener", title: c.name }, inner) : el("div", { style: "display:flex;flex-direction:column;align-items:center;gap:10px" }, inner);
+        g.appendChild(el("div", { class: "client" }, [box, tools("clientes", c)]));
+      });
+      return g;
+    },
+    proyectos: function (list) {
+      var g = el("div", { class: "projects" });
+      list.forEach(function (p) {
+        g.appendChild(el("article", { class: "project" }, [
+          p.img ? el("img", { src: p.img, alt: "", loading: "lazy" }) : null,
+          el("div", { class: "pb" }, [
+            p.who ? el("div", { class: "who", text: p.who }) : null,
+            el("h3", { text: p.title }),
+            p.desc ? el("p", { class: "d", text: p.desc }) : null
+          ]),
+          tools("proyectos", p)
+        ]));
+      });
+      return g;
+    },
+    articulos: function (list) {
+      var g = el("div", { class: "articles" });
+      list.slice().sort(function (a, b) { return (b.date || "").localeCompare(a.date || ""); }).forEach(function (a) {
+        var link = safeUrl(a.link), more = null;
+        if (a.body) more = el("button", { type: "button", class: "readmore", text: "Leer artículo", onclick: function () { viewArticle(a); } });
+        else if (link) more = el("a", { class: "readmore", href: link, target: "_blank", rel: "noopener", text: "Leer en " + host(link) });
+        g.appendChild(el("article", { class: "article" + (a.img ? "" : " noimg") }, [
+          a.img ? el("img", { src: a.img, alt: "", loading: "lazy" }) : null,
+          el("div", null, [
+            a.date ? el("time", { datetime: a.date, text: fmtDate(a.date) }) : null,
+            el("h3", { text: a.title }),
+            a.summary ? el("p", { class: "s", text: a.summary }) : null,
+            more
+          ]),
+          tools("articulos", a)
+        ]));
+      });
+      return g;
+    }
+  };
+
+
+  // ---------- búsquedas ----------
+  var jobsList = $("#jobs-list");
+  var spont = $("#cv-spont");
+  if (spont) { spont.href = formLink("CV espontáneo"); spont.target = "_blank"; spont.rel = "noopener"; }
+  if (false) spont.href = mailto("CV espontáneo", "Hola, equipo de Sílex:\n\nLes envío mi CV para próximas búsquedas. Lo adjunto a este mail.\n\nNombre y apellido:\nTeléfono:\nLocalidad:\nÁrea o puesto de interés:\n\nGracias.");
+  function jobChips(j) {
+    var c = el("div", { class: "chips" });
+    [j.place, j.mode].forEach(function (v) { if (v) c.appendChild(el("span", { class: "chip", text: v })); });
+    if (j.open === false) c.appendChild(el("span", { class: "chip st", text: "Cerrada, no se ve en la página" }));
+    return c.childNodes.length ? c : null;
+  }
+  function applyBtn(j) {
+    var link = safeUrl(j.apply);
+    return link ? el("a", { class: "btn btn-primary", href: link, target: "_blank", rel: "noopener", text: "Postularme" })
+                : el("a", { class: "btn btn-primary", href: formLink(j.title + (j.company ? " (" + j.company + ")" : "")), target: "_blank", rel: "noopener" }, ["Postularme"]);
+  }
+  function viewJob(j) {
+    viewBody.textContent = "";
+    var body = el("div", { class: "body" });
+    String(j.desc || "").split(/\n\s*\n/).forEach(function (para) { if (para.trim()) body.appendChild(el("p", { text: para.trim(), style: "white-space:pre-line" })); });
+    var link = safeUrl(j.apply);
+    viewBody.appendChild(el("article", { class: "job-detail" }, [
+      j.company ? el("div", { class: "co", text: j.company }) : null,
+      el("h2", { text: j.title }),
+      jobChips(j),
+      body,
+      el("div", { class: "actions" }, [applyBtn(j)]),
+      el("p", { class: "cap", text: link ? "" : "Se abre el formulario de postulación con la búsqueda ya completada: sumá tus datos y tu CV." })
+    ]));
+    dlgView.showModal();
+  }
+  function renderJobs() {
+    if (!jobsList) return;
+    jobsList.textContent = "";
+    var list = content.busquedas.filter(function (j) { return editor || j.open !== false; });
+    var holder = jobsList.parentNode;
+    var oldEmpty = holder.querySelector(".jobs-empty"); if (oldEmpty) oldEmpty.remove();
+    var oldAdd = holder.querySelector(".jobs-add"); if (oldAdd) oldAdd.remove();
+    if (editor) {
+      var addRow = el("div", { class: "add-row jobs-add", style: "margin:36px 0 0" }, [addButton("busquedas")]);
+      holder.insertBefore(addRow, jobsList);
+    }
+    if (!list.length) {
+      jobsList.hidden = true;
+      holder.insertBefore(el("div", { class: "jobs-empty" }, [
+        el("p", { text: editor ? "Todavía no publicaste búsquedas. Las que marques como abiertas se ven acá." : "En este momento no tenemos búsquedas abiertas. Podés dejarnos tu CV igual." })
+      ]), jobsList);
+      return;
+    }
+    jobsList.hidden = false;
+    jobsList.style.marginTop = editor ? "20px" : "";
+    list.forEach(function (j) {
+      jobsList.appendChild(el("article", { class: "job" + (j.open === false ? " closed" : "") }, [
+        j.company ? el("div", { class: "co", text: j.company }) : null,
+        el("h3", { text: j.title }),
+        jobChips(j),
+        j.desc ? el("p", { class: "d", text: j.desc }) : null,
+        el("div", { class: "ja" }, [
+          applyBtn(j),
+          j.desc ? el("button", { type: "button", class: "readmore", text: "Ver detalle", onclick: function () { viewJob(j); } }) : null
+        ]),
+        tools("busquedas", j)
+      ]));
+    });
+  }
+
+  // ---------- enlaces externos (algunas vistas bloquean abrir pestañas) ----------
+  function linkFallback(h) {
+    viewBody.textContent = "";
+    var isMail = h.indexOf("mailto:") === 0;
+    var shown = isMail ? h.slice(7).split("?")[0] : h;
+    var inp = el("input", { type: "text", readonly: "readonly", value: shown, style: "width:100%;font:inherit;font-size:15px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:48px" });
+    var copyBtn = el("button", { type: "button", class: "btn btn-primary", text: "Copiar" });
+    copyBtn.addEventListener("click", function () {
+      inp.select();
+      var done = function () { copyBtn.textContent = "¡Copiado!"; };
+      try { navigator.clipboard.writeText(shown).then(done, function () { document.execCommand("copy"); done(); }); }
+      catch (e) { try { document.execCommand("copy"); done(); } catch (e2) {} }
+    });
+    viewBody.appendChild(el("div", null, [
+      el("h2", { text: isMail ? "Escribinos a este mail" : "Abrí este link" }),
+      el("p", { class: "cap", text: isMail ? "No pudimos abrir tu correo desde acá. Copiá la dirección y escribinos desde tu mail." : "Tu navegador no dejó abrir el enlace desde esta vista. Copialo y pegalo en una pestaña nueva." }),
+      el("div", { style: "display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;align-items:center" }, [inp, copyBtn])
+    ]));
+    dlgView.showModal();
+    setTimeout(function () { inp.select(); }, 50);
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    var h = a.href || "";
+    var external = /^mailto:/i.test(h) || (/^https?:/i.test(h) && a.origin !== location.origin);
+    if (!external) return;
+    e.preventDefault();
+    var w = null;
+    try { w = window.open(h, "_blank"); } catch (err) { w = null; }
+    if (w) { try { w.opener = null; } catch (err) {} return; }
+    linkFallback(h);
+  });
+
+  // ---------- visor ----------
+  var dlgView = $("#dlg-view"), viewBody = $("#view-body");
+  function viewPhoto(f) {
+    viewBody.textContent = "";
+    viewBody.appendChild(el("img", { class: "big", src: f.img, alt: f.caption || "Foto de Sílex" }));
+    if (f.caption) viewBody.appendChild(el("p", { class: "cap", text: f.caption }));
+    dlgView.showModal();
+  }
+  function viewArticle(a) {
+    viewBody.textContent = "";
+    var body = el("div", { class: "body" });
+    if (a.img) body.appendChild(el("img", { class: "big", src: a.img, alt: "" }));
+    String(a.body).split(/\n\s*\n/).forEach(function (para) { if (para.trim()) body.appendChild(el("p", { text: para.trim() })); });
+    var link = safeUrl(a.link);
+    viewBody.appendChild(el("article", null, [
+      a.date ? el("time", { datetime: a.date, text: fmtDate(a.date) }) : null,
+      el("h2", { text: a.title }),
+      body,
+      link ? el("a", { class: "readmore", href: link, target: "_blank", rel: "noopener", text: "Ver publicación original en " + host(link) }) : null
+    ]));
+    dlgView.showModal();
+    viewBody.scrollTop = 0;
+  }
+  document.querySelectorAll(".dlg").forEach(function (d) {
+    d.addEventListener("click", function (e) {
+      if (e.target.closest("[data-close]")) d.close();
+      else if (e.target === d) d.close();
+    });
+  });
+
+  // ---------- contenido desde la planilla de Google ----------
+  var SHEET_ID = "1Plzy-dYnfEv_EkGMZG-ERvFSyTFXvFA3E-z0vnT97Jw";
+  function norm(s) { return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); }
+  function parseCSV(text) {
+    var rows = [], row = [], f = "", q = false;
+    for (var i = 0; i < text.length; i++) {
+      var ch = text[i];
+      if (q) {
+        if (ch === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; }
+        else f += ch;
+      } else if (ch === '"') q = true;
+      else if (ch === ",") { row.push(f); f = ""; }
+      else if (ch === "\n" || ch === "\r") {
+        if (ch === "\r" && text[i + 1] === "\n") i++;
+        row.push(f); rows.push(row); row = []; f = "";
+      } else f += ch;
+    }
+    if (f !== "" || row.length) { row.push(f); rows.push(row); }
+    return rows;
+  }
+  function imgUrl(v) {
+    v = String(v || "").trim();
+    if (!v) return "";
+    if (/^img\//.test(v)) return v;
+    var m = v.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:[^#]*&)?id=|thumbnail\?(?:[^#]*&)?id=)([\w-]{20,})/) || v.match(/docs\.google\.com\/.*\/d\/([\w-]{20,})/);
+    if (m) return "https://drive.google.com/thumbnail?id=" + m[1] + "&sz=w1600";
+    return safeUrl(v);
+  }
+  function isoDate(v) {
+    v = String(v || "").trim();
+    var m = v.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/); if (m) return m[1] + "-" + ("0" + m[2]).slice(-2) + "-" + ("0" + m[3]).slice(-2);
+    m = v.match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{2,4})/); if (m) { var y = m[3].length === 2 ? "20" + m[3] : m[3]; return y + "-" + ("0" + m[2]).slice(-2) + "-" + ("0" + m[1]).slice(-2); }
+    m = v.match(/^Date\((\d+),(\d+),(\d+)/); if (m) return m[1] + "-" + ("0" + (+m[2] + 1)).slice(-2) + "-" + ("0" + m[3]).slice(-2);
+    return v;
+  }
+  var MAP = {
+    busquedas: { tab: "Busquedas", cols: { title: "puesto", company: "empresa", place: "ubicacion", mode: "modalidad", desc: "descripcion", apply: "link de postulacion", open: "abierta" }, req: "title" },
+    clientes: { tab: "Clientes", cols: { name: "nombre", img: "logo", sector: "rubro o ciudad", url: "sitio web" }, req: "name" },
+    proyectos: { tab: "Proyectos", cols: { title: "titulo", who: "cliente", desc: "descripcion", img: "foto" }, req: "title" },
+    articulos: { tab: "Articulos", cols: { title: "titulo", date: "fecha", summary: "resumen", body: "texto completo", link: "link externo", img: "imagen" }, req: "title" },
+    fotos: { tab: "Fotos", cols: { img: "foto", caption: "epigrafe" }, req: "img" }
+  };
+  function rowsToItems(type, rows) {
+    var M = MAP[type]; if (!rows.length) return [];
+    var hdr = rows[0].map(norm), idx = {};
+    Object.keys(M.cols).forEach(function (k) { idx[k] = hdr.indexOf(M.cols[k]); });
+    if (idx[M.req] < 0) return null;
+    var out = [];
+    rows.slice(1).forEach(function (r, n) {
+      var it = { id: type + "-" + n };
+      Object.keys(idx).forEach(function (k) { it[k] = idx[k] >= 0 ? String(r[idx[k]] || "").trim() : ""; });
+      if (!it[M.req]) return;
+      if (it.img !== undefined) it.img = imgUrl(it.img);
+      if (type === "busquedas") it.open = !/^(no|n|false|falso|0|cerrada)$/i.test(it.open);
+      if (type === "articulos") it.date = isoDate(it.date);
+      if (type === "fotos" && !it.img) return;
+      out.push(it);
+    });
+    return out;
+  }
+  function loadSheet() {
+    if (!SHEET_ID || !window.fetch) return;
+    var base = "https://docs.google.com/spreadsheets/d/" + SHEET_ID + "/gviz/tq?tqx=out:csv&headers=1&sheet=";
+    Promise.all(ORDER.concat(["busquedas"]).map(function (type) {
+      return fetch(base + encodeURIComponent(MAP[type].tab), { cache: "no-store" })
+        .then(function (r) { if (!r.ok) throw 0; return r.text(); })
+        .then(function (txt) {
+          if (/^\s*</.test(txt)) throw 0; // no es CSV (planilla no compartida)
+          var items = rowsToItems(type, parseCSV(txt));
+          if (items) content[type] = items;
+        })
+        .catch(function () {});
+    })).then(function () { render(); });
+  }
+
+  render();
+  loadSheet();
+})();
+</script>
+</body>
+</html>
